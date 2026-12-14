@@ -38,7 +38,7 @@ jobs:
       # Requires a trusted publisher registered on RubyGems for this gem,
       # naming the repository owner, the repository, and this file.
       - name: Authenticate to RubyGems
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       - name: Publish to RubyGems
         run: gem push yandex360-*.gem
