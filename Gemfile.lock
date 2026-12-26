@@ -60,7 +60,7 @@ GEM
       net-http (~> 0.5)
     faraday-retry (2.4.0)
       faraday (~> 2.0)
-    fiddle (1.1.8)
+    fiddle (1.1.9)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     io-console (0.9.4)
